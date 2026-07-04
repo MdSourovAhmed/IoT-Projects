@@ -1,7 +1,7 @@
 /************************************************
    Student Name : Md. Sourov Ahmed
    Student ID   : IT24651
-   Project Title: Smart Room Guardian Pro
+   Project Title: Smart Room Guardian 
 
    Features:
    - Temperature & Humidity Monitoring
@@ -18,7 +18,7 @@
 
 #define BLYNK_TEMPLATE_ID "TMPL6pAM3lbmm"
 #define BLYNK_TEMPLATE_NAME "Test"
-#define BLYNK_AUTH_TOKEN "0ZH1lHXYTF9Gcr0DT9Fz8kSXse6DIC9v"
+#define BLYNK_AUTH_TOKEN "Add-your-token-here"
 
 #define BLYNK_PRINT Serial
 
@@ -407,7 +407,7 @@ void sendData()
 
   Serial.println();
   Serial.println("====================================");
-  Serial.println("Smart Room Guardian Pro");
+  Serial.println("Smart Room Guardian");
   Serial.println("Student Name: Md. Sourov Ahmed");
   Serial.println("Student ID: IT24651");
   Serial.println("====================================");
